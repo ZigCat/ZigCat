@@ -8,7 +8,4 @@
 
 ### My social media:
 
-[<img src='https://github.com/gauravghongde/social-icons/blob/master/SVG/Color/Telegram.svg' width="48px" height="48px" />](https://t.me/solomon517)  
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ZigCat)](https://github.com/anuraghazra/github-readme-stats)
+[<img src='https://github.com/gauravghongde/social-icons/blob/master/SVG/Color/Telegram.svg' width="48px" height="48px" />](https://t.me/solomon517)
