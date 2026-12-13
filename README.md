@@ -1,7 +1,7 @@
 # Solomon Kazakpayev
 ### Java Backend Developer, 5+ years of experience
 
-Senior Java Developer with **5 years** of commercial software development experience, including 2 years in the **fintech industry**. Experienced in working with cross-functional both remote and on-site teams of 2–20 members, following Agile/Scrum methodologies. 1 year of experience as a **Team Lead** of a product development team. Experienced in driving the full software development lifecycle, from business requirements analysis and task decomposition to implementation, automated testing, CI/CD, and production releases. Focused on building highly available, fault-tolerant, and high-performance financial systems.
+Senior Java Developer with **5 years** of commercial software development experience, including more than 1.5 years in the **fintech industry**. Experienced in working with cross-functional both remote and on-site teams of 2–20 members, following Agile/Scrum methodologies. 1 year of experience as a **Team Lead** of a product development team. Experienced in driving the full software development lifecycle, from business requirements analysis and task decomposition to implementation, automated testing, CI/CD, and production releases. Focused on building highly available, fault-tolerant, and high-performance financial systems.
 
 ### Skills:
 
